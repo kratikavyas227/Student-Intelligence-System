@@ -45,7 +45,7 @@ Student-Intelligence-System/
 
 1. Clone the repository:
 
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/kratikavyas227/Student-Intelligence-System.git
 
 2. Navigate to the project:
 
